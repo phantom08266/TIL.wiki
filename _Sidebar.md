@@ -4,3 +4,4 @@
 - [3장 내용 정리](https://github.com/phantom08266/TIL/wiki/%5B3%EC%9E%A5%5D-%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%8F%89%EB%93%B1)
 - [4장 내용 정리](https://github.com/phantom08266/TIL/wiki/%5B4%EC%9E%A5%5D-%ED%94%84%EB%9D%BC%EC%9D%B4%EB%B2%84%EC%8B%9C)
 - [5장 내용 정리](https://github.com/phantom08266/TIL/wiki/%5B5%EC%9E%A5%5D-%EC%86%94%EC%A7%81%ED%9E%88-%EB%A7%90%ED%95%98%EC%9E%90%EB%A9%B4)
+- [6장 내용 정리](https://github.com/phantom08266/TIL/wiki/%5B6%EC%9E%A5%5D-%EB%8F%8C%EC%95%84%EC%98%A8-'%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%8F%89%EB%93%B1)
