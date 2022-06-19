@@ -2,7 +2,7 @@
 
 <details>
     <summary>
-        📌 챕터 별 내용정리
+        📃 챕터 별 내용정리
     </summary>
 
 - [1장 내용 정리](https://github.com/phantom08266/TIL/wiki/%5B1%EC%9E%A5%5D-%EB%8B%A4%EC%A4%91-%ED%86%B5%ED%99%94%EB%A5%BC-%EC%A7%80%EC%9B%90%ED%95%98%EB%8A%94-Money-%EA%B0%9D%EC%B2%B4)
