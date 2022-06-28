@@ -29,6 +29,17 @@
 - [16장 내용 정리](https://github.com/phantom08266/TIL/wiki/%5B16%EC%9E%A5%5D-%EB%93%9C%EB%94%94%EC%96%B4,-%EC%B6%94%EC%83%81%ED%99%94)
 - [18장 내용 정리](https://github.com/phantom08266/TIL/wiki/%5B18%EC%9E%A5%5D-xunit%EC%9C%BC%EB%A1%9C-%EA%B0%80%EB%8A%94--%EC%B2%AB%EA%B1%B8%EC%9D%8C)
 - [19장 내용 정리](https://github.com/phantom08266/TIL/wiki/%5B19%EC%9E%A5%5D-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%B0%A8%EB%A6%AC%EA%B8%B0)
+</details>
+
+# 📌 JPA 프로그래밍
+
+<details>
+    <summary>
+        📃 챕터별 내용정리
+    </summary>
+
+- [1장 JPA 장단점 맛보기 소개](https://github.com/phantom08266/TIL/wiki/TDD-%ED%95%99%EC%8A%B5-%EB%82%B4%EC%9A%A9(%EC%B0%B8%EA%B3%A0-%EB%8F%84%EC%84%9C-:-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A3%BC%EB%8F%84-%EA%B0%9C%EB%B0%9C))
+- [2장 JPA의 시작](https://github.com/phantom08266/TIL/wiki/2%EB%B6%80-%ED%95%99%EC%8A%B5-%EB%82%B4%EC%9A%A9)
 
 </details>
 
