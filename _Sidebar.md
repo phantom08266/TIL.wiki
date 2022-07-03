@@ -7,6 +7,7 @@
 
 - [1부 화폐 예제를 통한 TDD 학습](https://github.com/phantom08266/TIL/wiki/TDD-%ED%95%99%EC%8A%B5-%EB%82%B4%EC%9A%A9(%EC%B0%B8%EA%B3%A0-%EB%8F%84%EC%84%9C-:-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A3%BC%EB%8F%84-%EA%B0%9C%EB%B0%9C))
 - [2부 xUnit의 일부 기능을 맛보기 구현](https://github.com/phantom08266/TIL/wiki/2%EB%B6%80-%ED%95%99%EC%8A%B5-%EB%82%B4%EC%9A%A9)
+- [3부 테스트 주도 개발의 패턴](https://github.com/phantom08266/TIL/wiki/3%EB%B6%80-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A3%BC%EB%8F%84-%EA%B0%9C%EB%B0%9C-%ED%8C%A8%ED%84%B4)
 
 </details>
 
