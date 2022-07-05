@@ -41,6 +41,7 @@
 
 - [1장 JPA 장단점 맛보기 소개](https://github.com/phantom08266/TIL/wiki/1%EC%9E%A5-JPA-%EC%86%8C%EA%B0%9C)
 - [2장 JPA의 시작](https://github.com/phantom08266/TIL/wiki/2%EC%9E%A5-JPA%EC%9D%98-%EC%8B%9C%EC%9E%91)
+- [3장 JPA의 시작](https://github.com/phantom08266/TIL/wiki/3%EC%9E%A5-%EC%98%81%EC%86%8D%EC%84%B1-%EA%B4%80%EB%A6%AC)
 
 </details>
 
