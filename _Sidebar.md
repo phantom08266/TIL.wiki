@@ -35,6 +35,7 @@
 - [29장 내용 정리](https://github.com/phantom08266/TIL/wiki/29%EC%9E%A5-xUnit-%ED%8C%A8%ED%84%B4)
 - [30장 내용 정리](https://github.com/phantom08266/TIL/wiki/30%EC%9E%A5-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
 - [31장 내용 정리](https://github.com/phantom08266/TIL/wiki/31%EC%9E%A5-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
+- [32장 내용 정리](https://github.com/phantom08266/TIL/wiki/32%EC%9E%A5-TDD-%EB%A7%88%EC%8A%A4%ED%84%B0%ED%95%98%EA%B8%B0)
 </details>
 
 # 📌 JPA 프로그래밍
