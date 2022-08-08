@@ -1,3 +1,5 @@
+예제 코드 : [Transactional 학습 코드](https://github.com/RedBlue-Labs/june_tech/tree/main/springboot/transactional)
+
 ## 트랜잭션이란?!
 
 더 이상 쪼갤 수 없는 작업 단위를 말한다.
