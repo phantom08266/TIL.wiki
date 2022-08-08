@@ -104,4 +104,5 @@ SERIALIZABLE | 발생하지 않음 | 발생하지 않음 | 발생하지 않음
 
 ## Reference
 
-[https://junhyunny.github.io/information/transcation-isolation/](https://junhyunny.github.io/information/transcation-isolation/)
+- [https://junhyunny.github.io/information/transcation-isolation/](https://junhyunny.github.io/information/transcation-isolation/)
+- 토비의 스프링
