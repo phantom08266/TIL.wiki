@@ -55,7 +55,5 @@
 
 # 📌 Spring
 
-<details>
-
 - [Transaction의 모든 것](https://github.com/phantom08266/TIL/wiki/1%EC%9E%A5-JPA-%EC%86%8C%EA%B0%9C)
-</details>
+
